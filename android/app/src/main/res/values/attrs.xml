@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- PinView Attributes - Renamed to avoid collisions with library attributes -->
+    <attr name="app_otp_box_background" format="reference|color" />
+    <attr name="app_otp_box_background_active" format="reference|color" />
+    <attr name="app_otp_box_background_success" format="reference|color" />
+    <attr name="app_otp_box_background_error" format="reference|color" />
+    <attr name="app_otp_text_size" format="dimension" />
+    <attr name="app_otp_width" format="dimension" />
+    <attr name="app_otp_length" format="integer" />
+
+    <!-- Progress Bar Attributes -->
+    <attr name="cpb_round_border" format="boolean" />
+
+    <!-- Theme Attributes -->
+    <attr name="app_buttonTheme" format="enum">
+        <enum name="dark" value="0" />
+        <enum name="light" value="1" />
+    </attr>
+
+    <!-- Navigation Attributes - Renamed to avoid collisions with Android system attributes -->
+    <attr name="app_startDestination" format="reference" />
+    <attr name="app_destination" format="reference" />
+    <attr name="app_defaultNavHost" format="boolean" />
+
+    <declare-styleable name="AppPinView">
+        <attr name="app_otp_box_background" />
+        <attr name="app_otp_box_background_active" />
+        <attr name="app_otp_box_background_success" />
+        <attr name="app_otp_box_background_error" />
+        <attr name="app_otp_text_size" />
+        <attr name="app_otp_width" />
+        <attr name="app_otp_length" />
+    </declare-styleable>
+</resources>
